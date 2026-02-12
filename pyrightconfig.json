@@ -1,0 +1,7 @@
+{
+  "venvPath": "inventory_customer_app",
+  "venv": ".venv",
+  "stubPath": "inventory_customer_app/typings",
+  "extraPaths": ["inventory_customer_app"],
+  "reportMissingTypeStubs": false
+}
